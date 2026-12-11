@@ -1,0 +1,8 @@
+{
+  "extends": "@payroll/config/tsconfig.base.json",
+  "compilerOptions": {
+    // shared with the browser, so it may use web APIs such as TextEncoder
+    "lib": ["ES2023", "DOM"]
+  },
+  "include": ["src"]
+}

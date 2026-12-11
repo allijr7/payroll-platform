@@ -1,0 +1,21 @@
+{
+  "name": "payroll-platform",
+  "private": true,
+  "packageManager": "pnpm@12.9.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev:api": "pnpm --filter @payroll/api dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "db:generate": "pnpm --filter @payroll/database db:generate",
+    "db:migrate": "pnpm --filter @payroll/database db:migrate",
+    "db:status": "pnpm --filter @payroll/database db:status",
+    "create-admin": "pnpm --filter @payroll/api create-admin",
+    "db:migrate:create": "pnpm --filter @payroll/database db:migrate:create",
+    "dev": "pnpm -r --parallel --if-present dev",
+    "dev:web": "pnpm --filter @payroll/web dev"
+  }
+}

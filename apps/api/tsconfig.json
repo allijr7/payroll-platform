@@ -1,0 +1,5 @@
+{
+  "extends": "@payroll/config/tsconfig.base.json",
+  "compilerOptions": { "types": ["node"] },
+  "include": ["src", "scripts", "tsup.config.ts"]
+}
